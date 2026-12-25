@@ -1,3 +1,5 @@
+![SOCPilots — One SOC platform. Any SIEM.](https://raw.githubusercontent.com/Socpilots/.github/main/profile/SOCPilots-cover.png)
+
 # SOCPilots
 
 **AI-assisted security operations and cyber simulation**
