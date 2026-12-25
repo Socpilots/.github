@@ -1,15 +1,21 @@
 # SOCPilots
 
-**SOCPilots — Founded by Mahmoud Younes.**
+**AI-assisted security operations and cyber simulation**
 
-Founded in **December 2025**, SOCPilots is an AI-assisted security operations platform that helps SOC teams investigate alerts, manage cases and coordinate incident response.
+SOCPilots helps security teams investigate alerts and coordinate incident response. **CyberLab by SOCPilots** lets teams recreate their network in an isolated environment and test how their defenses respond to simulated attacks.
 
-The platform brings together contextual AI assistance, security-tool integrations and automated playbooks, with analysts in control through permissions, approval workflows and audit trails.
+[Visit SOCPilots](https://www.socpilots.com) · [Explore CyberLab](https://lab.socpilots.com)
 
-## Founder
+## SOCPilots for security operations
 
-[Mahmoud Younes](https://github.com/mjounes2) — Founder of SOCPilots.
+Analysts can trace an alert back to the evidence in their SIEM, investigate related activity with AI assistance, and manage the case in one workspace. Teams can use playbooks to coordinate response steps, require approval for sensitive actions, and review the audit trail.
 
-## Project status
+## CyberLab for cyber simulation
+
+Security teams can build a network topology from virtual machines and containers, reproduce network conditions, and simulate attack scenarios across multiple hosts. For example, a team can recreate a web application environment, run a scenario, and check which alerts reach its SIEM.
+
+## About SOCPilots
+
+[Mahmoud Younes](https://github.com/mjounes2) founded SOCPilots in December 2025.
 
 SOCPilots is actively developed. Feature availability varies by release. The self-hosted appliance is under development.
